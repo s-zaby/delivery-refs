@@ -1,0 +1,99 @@
+[
+  {
+    "SiteKey": "68102",
+    "Description": "Поштомат \"Нова Пошта\" №46983: вул. Героїв Небесної Сотні, 76 (маг. \"Тайстра\")",
+    "DescriptionRu": "Почтомат \"Новая Почта\" №46983: ул. Героев Небесной Сотни, 76 (маг. \"Тайстра\")",
+    "ShortAddress": "Шепетівка, Героїв Небесної Сотні, 76 (маг. \"Тайстра\")",
+    "ShortAddressRu": "Шепетовка, Героев Небесной Сотни, 76 (маг. \"Тайстра\")",
+    "Phone": "",
+    "TypeOfWarehouse": "f9316480-5f2d-425d-bc2c-ac7cd29decf0",
+    "Ref": "64dbb6a3-cb27-11ee-a6e9-d4f5ef0df2b9",
+    "Number": "46983",
+    "CityRef": "e221d64b-391c-11dd-90d9-001a92567626",
+    "CityDescription": "Шепетівка",
+    "CityDescriptionRu": "Шепетовка",
+    "SettlementRef": "e7203d4c-4b33-11e4-ab6d-005056801329",
+    "SettlementDescription": "Шепетівка",
+    "SettlementAreaDescription": "Хмельницька",
+    "SettlementRegionsDescription": "Шепетівський",
+    "SettlementTypeDescription": "місто",
+    "SettlementTypeDescriptionRu": "город",
+    "Longitude": "27.072952000000000",
+    "Latitude": "50.182871000000000",
+    "PostFinance": "0",
+    "BicycleParking": "0",
+    "PaymentAccess": "1",
+    "POSTerminal": "0",
+    "InternationalShipping": "0",
+    "SelfServiceWorkplacesCount": "0",
+    "TotalMaxWeightAllowed": "20",
+    "PlaceMaxWeightAllowed": "0",
+    "SendingLimitationsOnDimensions": {
+      "Width": 40,
+      "Height": 30,
+      "Length": 60
+    },
+    "ReceivingLimitationsOnDimensions": {
+      "Width": 40,
+      "Height": 30,
+      "Length": 60
+    },
+    "Reception": {
+      "Monday": "-",
+      "Tuesday": "-",
+      "Wednesday": "-",
+      "Thursday": "-",
+      "Friday": "-",
+      "Saturday": "-",
+      "Sunday": "-"
+    },
+    "Delivery": {
+      "Monday": "-",
+      "Tuesday": "-",
+      "Wednesday": "-",
+      "Thursday": "-",
+      "Friday": "-",
+      "Saturday": "-",
+      "Sunday": "-"
+    },
+    "Schedule": {
+      "Monday": "00:01-23:59",
+      "Tuesday": "00:01-23:59",
+      "Wednesday": "00:01-23:59",
+      "Thursday": "00:01-23:59",
+      "Friday": "00:01-23:59",
+      "Saturday": "00:01-23:59",
+      "Sunday": "00:01-23:59"
+    },
+    "DistrictCode": "3/пш",
+    "WarehouseStatus": "Working",
+    "WarehouseStatusDate": "2024-02-21 00:00:00",
+    "WarehouseIllusha": "0",
+    "CategoryOfWarehouse": "Postomat",
+    "Direct": "",
+    "RegionCity": "ХМЕЛЬНИЦЬКИЙ",
+    "WarehouseForAgent": "0",
+    "GeneratorEnabled": "0",
+    "MaxDeclaredCost": "29000",
+    "WorkInMobileAwis": "0",
+    "DenyToSelect": "0",
+    "CanGetMoneyTransfer": "0",
+    "HasMirror": "0",
+    "HasFittingRoom": "0",
+    "OnlyReceivingParcel": "0",
+    "PostMachineType": "FullDayService",
+    "PostalCodeUA": "30405",
+    "WarehouseIndex": "69/46983",
+    "BeaconCode": "",
+    "Location": "",
+    "PostomatFor": "Sender"
+  },
+  {
+    "Ref": "f2ae6fa1-bf4f-11ed-9eb1-d4f5ef0df2b8",
+    "_deleted": true
+  },
+  {
+    "Ref": "fe1ed72c-2b8f-11ee-9eb1-d4f5ef0df2b8",
+    "_deleted": true
+  }
+]
